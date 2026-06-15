@@ -1,0 +1,49 @@
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 64px 16px;
+  text-align: center;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(255, 255, 255, 0.12);
+  border-top-color: #ffd24a;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.emoji {
+  font-size: 44px;
+}
+
+.text {
+  margin: 0;
+  font-size: 16px;
+  color: #9a9aac;
+}
+
+.retry {
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0a0a0f;
+  background: #ffd24a;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.retry:hover {
+  background: #ffdb6a;
+}

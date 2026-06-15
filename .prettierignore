@@ -1,0 +1,7 @@
+node_modules
+dist
+.next
+**/next-env.d.ts
+server/uploads
+server/db.json
+package-lock.json
